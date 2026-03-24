@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="校園戀曲 - 一個輕鬆有趣的互動式戀愛故事網站">
+  <title>校園戀曲 ─ 那年春天的邂逅</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="container">
+    <!-- 首頁 -->
+    <div id="title-screen" class="card">
+      <div class="title-decoration">✿</div>
+      <h1>校園戀曲</h1>
+      <p class="subtitle">─ 那年春天的邂逅 ─</p>
+      <p class="intro">
+        春風微拂的四月，你踏進了大學校園。<br>
+        一次不經意的相遇，一段悄然萌芽的情感……<br>
+        你的每一個選擇，都將改變故事的走向。
+      </p>
+      <button id="start-btn" class="btn btn-primary" onclick="startStory()">
+        ❀ 開始故事 ❀
+      </button>
+    </div>
+
+    <!-- 故事區 -->
+    <div id="story-screen" class="card hidden">
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <div id="story-text" class="story-text"></div>
+      <div id="choices" class="choices"></div>
+    </div>
+
+    <!-- 結局區 -->
+    <div id="ending-screen" class="card hidden">
+      <div class="ending-decoration">✦</div>
+      <h2 id="ending-title" class="ending-title"></h2>
+      <div id="ending-badge" class="ending-badge"></div>
+      <p id="ending-text" class="ending-text"></p>
+      <button class="btn btn-primary" onclick="restartStory()">
+        ✿ 重新開始故事 ✿
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
